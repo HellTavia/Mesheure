@@ -1,0 +1,12 @@
+node_modules/
+/dist/
+# projet Android généré par Capacitor (recréé par build-apk.bat)
+/android/
+*.apk
+*.aab
+.DS_Store
+*.log
+*.jks
+*.keystore
+*.p12
+local.properties
